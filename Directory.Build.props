@@ -1,0 +1,23 @@
+<Project>
+  <PropertyGroup>
+    <!-- Shared build settings for every project in the solution -->
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Required by the [LibraryImport] source generator in both projects. -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <Authors>CompactSharp</Authors>
+    <Product>CompactSharp</Product>
+    <Company>CompactSharp</Company>
+    <Copyright>© CompactSharp contributors</Copyright>
+    <Version>1.0.0</Version>
+    <!-- Central platform list; individual projects narrow this as needed -->
+    <Platforms>x64;arm64</Platforms>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+</Project>

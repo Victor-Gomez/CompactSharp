@@ -1,0 +1,25 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+arm64/
+[Aa]pp[Pp]ackages/
+*.user
+*.suo
+.vs/
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+
+# WinUI / MSIX generated
+*.appx
+*.msix
+*.appxbundle
+Generated Files/
